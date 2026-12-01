@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Painel de Vendas — Coelhot Persianas</title>
+<meta name="theme-color" content="#070707">
+<link rel="icon" href="/icons/icon-192.png">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+<link rel="stylesheet" href="/css/admin.css">
+</head>
+<body class="adm">
+
+<div class="login" id="login">
+  <form class="login-box" id="loginForm">
+    <img src="/img/logo.jpg" alt="Coelhot Persianas">
+    <h1>Painel de vendas</h1>
+    <label class="f">Senha<input type="password" id="pwd" autocomplete="current-password" required></label>
+    <div class="err" id="loginErr"></div>
+    <button class="btn btn-gold" style="width:100%;justify-content:center">Entrar</button>
+  </form>
+</div>
+
+<div class="app" id="app" hidden>
+  <header class="adm-top">
+    <img src="/img/logo.jpg" alt="Coelhot" class="adm-logo">
+    <nav class="tabs" id="tabs">
+      <button class="on" data-tab="leads">Orçamentos</button>
+      <button data-tab="produtos">Produtos e preços</button>
+      <button data-tab="depoimentos">Depoimentos</button>
+    </nav>
+    <div class="adm-actions"><a class="chip" href="/" target="_blank">Ver site</a><button class="chip" id="logout">Sair</button></div>
+  </header>
+
+  <main class="adm-main">
+    <section data-pane="leads">
+      <div class="kpis" id="kpis"></div>
+      <div class="toolbar">
+        <input class="search" id="q" placeholder="Buscar nome, telefone, cidade...">
+        <div class="status-filter" id="sf"></div>
+        <button class="btn btn-outline" id="csv">Exportar CSV</button>
+        <button class="btn btn-outline" id="reload">Atualizar</button>
+      </div>
+      <div class="leads" id="leads"></div>
+    </section>
+
+    <section data-pane="produtos" hidden>
+      <p class="hint">Edite nomes, textos e o preço por m² (usado na estimativa quando <b>SHOW_PRICES=true</b> no .env). Imagens: coloque o arquivo em <code>public/img/</code> e informe o caminho, ex. <code>/img/rolo.jpg</code>.</p>
+      <div id="prods"></div>
+      <div class="toolbar"><button class="btn btn-outline" id="addProd">+ Novo produto</button><button class="btn btn-gold" id="saveProds">Salvar produtos</button><span class="saved" id="prodSaved"></span></div>
+    </section>
+
+    <section data-pane="depoimentos" hidden>
+      <p class="hint">Cadastre depoimentos reais de clientes (com autorização). A seção “Depoimentos” aparece no site automaticamente quando houver pelo menos um.</p>
+      <div id="deps"></div>
+      <div class="toolbar"><button class="btn btn-outline" id="addDep">+ Novo depoimento</button><button class="btn btn-gold" id="saveDeps">Salvar depoimentos</button><span class="saved" id="depSaved"></span></div>
+    </section>
+  </main>
+</div>
+
+<script src="/js/admin.js" defer></script>
+</body>
+</html>

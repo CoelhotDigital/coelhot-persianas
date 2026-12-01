@@ -1,0 +1,20 @@
+{
+  "name": "Coelhot Persianas",
+  "short_name": "Coelhot",
+  "description": "Catálogo de persianas sob medida e orçamento pelo WhatsApp.",
+  "start_url": "/?utm_source=app&utm_medium=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#070707",
+  "theme_color": "#070707",
+  "lang": "pt-BR",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Fazer orçamento", "url": "/#orcamento" },
+    { "name": "Ver catálogo", "url": "/#catalogo" }
+  ]
+}

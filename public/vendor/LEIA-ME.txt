@@ -1,0 +1,3 @@
+Opcional: para não depender do CDN, baixe a biblioteca Lottie aqui dentro:
+  curl -o public/vendor/lottie_light.min.js https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie_light.min.js
+O site usa esta cópia automaticamente se o CDN falhar.

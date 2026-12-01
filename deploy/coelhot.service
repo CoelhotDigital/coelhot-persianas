@@ -1,0 +1,14 @@
+# /etc/systemd/system/coelhot.service  (alternativa ao Docker)
+[Unit]
+Description=Coelhot Persianas
+After=network.target
+
+[Service]
+WorkingDirectory=/var/www/coelhot
+ExecStart=/usr/bin/node server.js
+Restart=always
+User=www-data
+Environment=NODE_ENV=production
+
+[Install]
+WantedBy=multi-user.target

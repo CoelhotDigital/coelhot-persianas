@@ -1,0 +1,72 @@
+[
+  {
+    "id": "rolo",
+    "nome": "Persianas Rolô",
+    "imagem": "/img/rolo.jpg",
+    "resumo": "Clean e moderna, enrola em um tubo discreto no alto da janela.",
+    "descricao": "A persiana rolô é a escolha mais versátil: tecido liso que enrola em um tubo superior, com acionamento por corrente ou motorizado. Disponível em tecidos translúcidos, screen e blackout.",
+    "beneficios": ["Visual minimalista", "Fácil de limpar", "Opção motorizada"],
+    "ambientes": ["Sala", "Quarto", "Escritório"],
+    "precoM2": 189
+  },
+  {
+    "id": "double-vision",
+    "nome": "Persianas Double Vision",
+    "imagem": "/img/double-vision.jpg",
+    "resumo": "Faixas translúcidas e opacas que se alternam para regular a luz.",
+    "descricao": "Também chamada de rolô duplo ou zebra, alterna faixas de tecido translúcido e opaco. Basta subir ou descer para escolher entre luz filtrada e privacidade, sem precisar recolher a persiana.",
+    "beneficios": ["Controle fino de luz", "Muito elegante", "Privacidade sob demanda"],
+    "ambientes": ["Sala", "Quarto", "Home office"],
+    "precoM2": 249
+  },
+  {
+    "id": "romana",
+    "nome": "Persianas Romana",
+    "imagem": "/img/romana.jpg",
+    "resumo": "Gomos de tecido que se dobram com acabamento sofisticado.",
+    "descricao": "A romana recolhe em gomos horizontais, criando um efeito de tecido dobrado que traz aconchego e sofisticação. Ideal para quem busca o charme de uma cortina com a praticidade da persiana.",
+    "beneficios": ["Aconchegante", "Acabamento premium", "Vários tecidos"],
+    "ambientes": ["Sala", "Quarto", "Varanda"],
+    "precoM2": 279
+  },
+  {
+    "id": "horizontal",
+    "nome": "Persianas Horizontais",
+    "imagem": "/img/horizontal.jpg",
+    "resumo": "Lâminas reguláveis em alumínio ou madeira para direcionar a luz.",
+    "descricao": "Lâminas horizontais que giram para direcionar a luz e a ventilação. Disponíveis em alumínio (resistente à umidade) e madeira (visual natural e quente).",
+    "beneficios": ["Direciona a luz", "Durável", "Ótima para cozinhas"],
+    "ambientes": ["Cozinha", "Escritório", "Banheiro"],
+    "precoM2": 169
+  },
+  {
+    "id": "vertical",
+    "nome": "Persianas Verticais",
+    "imagem": "/img/vertical.jpg",
+    "resumo": "Perfeitas para grandes vãos e portas de correr.",
+    "descricao": "Lâminas verticais que giram e recolhem para a lateral. A solução clássica para janelas amplas, portas de vidro e ambientes comerciais.",
+    "beneficios": ["Ideal para vãos grandes", "Custo-benefício", "Uso comercial"],
+    "ambientes": ["Sala", "Escritório", "Comércio"],
+    "precoM2": 129
+  },
+  {
+    "id": "tela-solar",
+    "nome": "Persianas Tela Solar",
+    "imagem": "/img/tela-solar.jpg",
+    "resumo": "Filtra o sol e o calor mantendo a vista para fora.",
+    "descricao": "Tecido técnico screen que bloqueia boa parte dos raios UV e do calor, sem tirar a visão externa. Protege móveis e pisos do desbotamento.",
+    "beneficios": ["Proteção UV", "Mantém a vista", "Reduz o calor"],
+    "ambientes": ["Sala", "Escritório", "Varanda"],
+    "precoM2": 219
+  },
+  {
+    "id": "blackout",
+    "nome": "Persianas Blackout",
+    "imagem": "/img/blackout.jpg",
+    "resumo": "Escurecimento total para dormir melhor.",
+    "descricao": "Tecido com bloqueio total de luz, ideal para quartos, home theaters e salas de reunião. Também ajuda no isolamento térmico do ambiente.",
+    "beneficios": ["Bloqueio total de luz", "Isolamento térmico", "Sono de qualidade"],
+    "ambientes": ["Quarto", "Home theater", "Sala de reunião"],
+    "precoM2": 229
+  }
+]

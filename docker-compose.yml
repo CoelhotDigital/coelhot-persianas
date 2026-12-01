@@ -1,0 +1,27 @@
+# Pronto para o Docker Manager da Hostinger (VPS).
+# As variáveis abaixo vêm das "Environment variables" do projeto no hPanel.
+services:
+  coelhot:
+    build:
+      context: https://github.com/CoelhotDigital/coelhot-persianas.git#master
+    image: coelhot-persianas:latest
+    container_name: coelhot
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    environment:
+      - PORT=3000
+      - WHATSAPP_NUMBER=${WHATSAPP_NUMBER:-5511999999999}
+      - ADMIN_PASSWORD=${ADMIN_PASSWORD}
+      - SHOW_PRICES=${SHOW_PRICES:-false}
+      - SITE_NAME=${SITE_NAME:-Coelhot Persianas}
+      - CITY_REGION=${CITY_REGION:-Atendemos toda a região}
+      - INSTAGRAM_URL=${INSTAGRAM_URL:-}
+      - FACEBOOK_URL=${FACEBOOK_URL:-}
+      - YOUTUBE_URL=${YOUTUBE_URL:-}
+      - NOTIFY_WEBHOOK=${NOTIFY_WEBHOOK:-}
+    volumes:
+      - coelhot_data:/app/data   # orçamentos e produtos ficam salvos aqui
+
+volumes:
+  coelhot_data:

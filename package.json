@@ -1,0 +1,9 @@
+{
+  "name": "coelhot-persianas",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Site/app de vendas da Coelhot Persianas — catálogo, orçamento e painel de leads",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
